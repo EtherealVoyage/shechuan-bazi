@@ -1,0 +1,43 @@
+name: 问题反馈（Bug Report）
+description: 报告排盘结果异常、界面问题或闪退崩溃
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量提供可复现的最小信息，**请勿在公开 Issue 中填写自己或他人的真实姓名与完整敏感隐私信息**，可使用虚构名称代替。
+  - type: input
+    id: app_version
+    attributes:
+      label: 应用版本
+      placeholder: 例如：v1.0.0（在设置页或系统应用信息中查看）
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备与系统版本
+      placeholder: 例如：Android 16 / HyperOS 3
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤与输入参数
+      description: 若涉及排盘结果或时区差异，请说明历法、日期时间、性别、地点/经度、夏令时及早晚子时设置。
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: 预期结果与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或补充说明（可选）

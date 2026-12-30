@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对应原图 icon-straight.svg (1024x1024)：按自适应图标 108dp/72dp 比例扩展为 1536x1536 视口并居中偏移 +256，严格保持原构图比例。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1536"
+    android:viewportHeight="1536">
+    <path
+        android:fillColor="#5F7F9E"
+        android:pathData="M614,514h52v508h-52z"
+        android:strokeWidth="12"
+        android:strokeColor="#5F7F9E"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#F1EEE6"
+        android:pathData="M742,514h52v508h-52z"
+        android:strokeWidth="12"
+        android:strokeColor="#F1EEE6"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#5F7F9E"
+        android:pathData="M870,514h52v508h-52z"
+        android:strokeWidth="12"
+        android:strokeColor="#5F7F9E"
+        android:strokeLineJoin="round" />
+</vector>

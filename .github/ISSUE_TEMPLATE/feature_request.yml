@@ -1,0 +1,23 @@
+name: 功能建议（Feature Request）
+description: 提出新功能、体验优化或历法口径讨论
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 描述具体看盘或使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的做法
+      description: 说明你希望的交互、展示或规则口径。
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        > 提示：本项目定位为克制、纯离线的排盘工具，暂不纳入流日/流时、神煞、自动断语、合婚、身强弱/喜用神/五行百分比与合化结论。

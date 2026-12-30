@@ -1,0 +1,20 @@
+{
+  "datasetId": "shechuan-places",
+  "dataVersion": "2026.12",
+  "builtAt": "2026-12-29",
+  "chinaProvinces": 34,
+  "chinaCities": 385,
+  "chinaCounties": 2813,
+  "chinaTaiwanCities": 20,
+  "chinaLegacyAliases": 1155,
+  "overseasCities": 21119,
+  "overseasMinPop": 25000,
+  "totalEntries": 24351,
+  "rawBytes": 2966623,
+  "gzipBytes": 756746,
+  "licenses": [
+    "AreaCity-JsSpider-StatsGov (MIT)",
+    "yescallop/areacodes (CC0 1.0)",
+    "GeoNames cities15000 (CC BY 4.0)"
+  ]
+}

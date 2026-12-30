@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="256 256 1024 1024" role="img" aria-label="涉川八字图标">
+  <rect x="256" y="256" width="1024" height="1024" rx="224" fill="#0E1B2C" />
+  <path d="M614,514h52v508h-52z" fill="#5F7F9E" stroke="#5F7F9E" stroke-width="12" stroke-linejoin="round" />
+  <path d="M742,514h52v508h-52z" fill="#F1EEE6" stroke="#F1EEE6" stroke-width="12" stroke-linejoin="round" />
+  <path d="M870,514h52v508h-52z" fill="#5F7F9E" stroke="#5F7F9E" stroke-width="12" stroke-linejoin="round" />
+</svg>

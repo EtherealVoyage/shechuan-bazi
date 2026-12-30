@@ -1,0 +1,49 @@
+涉川八字 (Shechuan Bazi)
+Copyright 2026 Warren
+
+This product includes software and public datasets distributed under the
+following licenses:
+
+------------------------------------------------------------------------------
+1. Open-Source Libraries
+------------------------------------------------------------------------------
+
+- tyme4j 1.5.4 (MIT License)
+  https://github.com/6tail/tyme4j
+  Used for calendar, sexagenary cycle, solar term, and lunar calculations.
+
+- AndroidX / Jetpack Compose / Activity / Lifecycle (Apache License 2.0)
+  https://developer.android.com/jetpack
+
+- Kotlin / Kotlinx Coroutines / Kotlinx Serialization (Apache License 2.0)
+  https://kotlinlang.org/
+
+- Guava listenablefuture / JetBrains annotations / JSpecify (Apache License 2.0)
+  Transitive dependencies required by AndroidX and Kotlin.
+
+------------------------------------------------------------------------------
+2. Offline Place & Administrative Region Datasets
+------------------------------------------------------------------------------
+
+The offline place index bundled at `app/src/main/assets/places/` was built
+from the following public sources:
+
+- xiangyuecn/AreaCity-JsSpider-StatsGov (MIT License)
+  https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov
+  Release tag: 2025.251231.260403
+  Modifications: Selected province/city/county administrative levels and seat
+  coordinates, converted coordinates from GCJ-02 to WGS-84, and generated
+  pinyin/initial search indexes.
+
+- yescallop/areacodes (CC0 1.0 Universal)
+  https://github.com/yescallop/areacodes
+  Used to attach historical renamed/merged administrative names (1981-2025)
+  as searchable aliases.
+
+- GeoNames: cities15000, countryInfo, admin1CodesASCII (CC BY 4.0)
+  Data source: https://www.geonames.org/
+  License: https://creativecommons.org/licenses/by/4.0/
+  Modifications: Filtered overseas cities by population (>= 25,000, keeping
+  national capitals and major cities), paired with Chinese/English names,
+  WGS-84 coordinates, and IANA time zones, and compressed into a single
+  offline TSV asset (`places_v1.tsv.gz`).
