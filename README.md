@@ -39,18 +39,15 @@
 
 ## 界面预览
 
-> 最终版 `v1.0.0` 实机演示截图（浅色主盘面、深色主盘面、含岁运六柱与流月、全球地区搜索、档案库）将在发布前补充至 `docs/images/`。
+以下截图均在真机实拍（使用公开示例日期 `2000-06-15 10:30` 与武汉市，不含任何个人档案）：
 
-<!--
-截图就绪后取消注释并确认文件名一致：
-| 浅色主盘面 | 深色主盘面 | 含岁运六柱与流月 |
+| 浅色主盘面 | 深色主盘面 | 含岁运六柱 |
 | :---: | :---: | :---: |
-| <img src="docs/images/chart-light.png" width="240" alt="浅色主盘面" /> | <img src="docs/images/chart-dark.png" width="240" alt="深色主盘面" /> | <img src="docs/images/chart-six-pillars.png" width="240" alt="含岁运六柱与流月" /> |
+| <img src="docs/images/chart-light.png" width="240" alt="浅色主盘面" /> | <img src="docs/images/chart-dark.png" width="240" alt="深色主盘面" /> | <img src="docs/images/chart-six-pillars.png" width="240" alt="含岁运六柱" /> |
 
-| 排盘输入与地区搜索 | 档案库 | 设置与外观 |
+| 真太阳时换算明细 | 离线地区与旧称搜索 | 设置与历法说明 |
 | :---: | :---: | :---: |
-| <img src="docs/images/input-search.png" width="240" alt="排盘输入与地区搜索" /> | <img src="docs/images/archive.png" width="240" alt="档案库" /> | <img src="docs/images/settings.png" width="240" alt="设置与外观" /> |
--->
+| <img src="docs/images/chart-detail.png" width="240" alt="真太阳时换算明细" /> | <img src="docs/images/input-search.png" width="240" alt="离线地区与旧称搜索" /> | <img src="docs/images/settings.png" width="240" alt="设置与历法说明" /> |
 
 ## 下载与安装
 
